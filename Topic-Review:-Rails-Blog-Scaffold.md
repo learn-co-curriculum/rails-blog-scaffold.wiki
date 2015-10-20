@@ -1,0 +1,1 @@
+## Topic Review - Rails Blog Scaffold
